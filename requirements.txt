@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision>=0.15
+ultralytics==8.4.146
+numpy
+pyyaml
+pillow
+opencv-python-headless
