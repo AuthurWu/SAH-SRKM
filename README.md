@@ -43,7 +43,13 @@ Try the deployed model without installing anything:
 
 ## Data availability
 
-The primary dataset (VP59) was collected under an insurance-company partnership and is **privacy-restricted; it cannot be released**. No VP59 images or annotations are distributed. To reproduce and verify the reported paired gains, the paper additionally evaluates three **public** vehicle-part datasets: carparts-seg, VehicleSeg10K (VS10K), and DSMLR.
+The primary dataset (VP59) was collected under an insurance-company partnership and is **privacy-restricted; it cannot be released**. No VP59 images or annotations are distributed. To reproduce and verify the reported paired gains, the paper additionally evaluates three **public** vehicle-part datasets:
+
+- **carparts-seg** — [dataset page and download](https://docs.ultralytics.com/datasets/segment/carparts-seg/) (3,833 images, 23 classes; source: Gianmarco Russo, 2023).
+- **VehicleSeg10K (VS10K)** — [official project page](https://github.com/Event-AHU/SAV) with [Baidu Drive](https://pan.baidu.com/s/1v0_VfTfzvdxqWw0TG4Ifsw?pwd=8bfb) and [Dropbox](https://www.dropbox.com/scl/fi/tgtdboa4pxa7rtfg9ag52/VehicleSeg10K.zip?rlkey=ex4ssmgb21agqyvg0rysbl9pv&st=o14a1fo3&dl=0) downloads; see also the [paper](https://arxiv.org/abs/2508.04260).
+- **DSMLR** — [Car-Parts-Segmentation repository](https://github.com/dsmlr/Car-Parts-Segmentation) (500 images, 18 classes, COCO annotations; [paper](https://doi.org/10.1007/s40747-021-00397-8)).
+
+The source code and trained weights in this repository are sufficient to run inference and to repeat the training protocol on those public datasets.
 
 ## Citation
 
